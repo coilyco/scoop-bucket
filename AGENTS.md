@@ -22,7 +22,7 @@ This repo only hosts manifests. Source code for each tool lives in its own `coil
 
 ## Commands
 
-No dev verbs, so this repo ships no justfile. [`.ward/ward.yaml`](.ward/ward.yaml) carries catalog metadata only. The autoupdate job runs `scripts/update-manifests.mjs` in CI, not from a local verb.
+No dev verbs, so this repo ships no justfile. The autoupdate job runs `scripts/update-manifests.mjs` in CI, not from a local verb.
 
 ## Validation
 
@@ -82,6 +82,5 @@ switching tasks, or ending a session. The remote is the only durable artifact.
 
 - [README.md](README.md) - human-facing intro.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
-- [.ward/ward.yaml](.ward/ward.yaml) - catalog metadata only.
 
 Cross-reference convention from [coilysiren/agentic-os-kai#313](https://github.com/coilysiren/agentic-os-kai/issues/313).
