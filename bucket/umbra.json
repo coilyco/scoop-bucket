@@ -1,17 +1,17 @@
 {
-    "version": "0.278.0",
+    "version": "0.279.0",
     "description": "Generate guarded CLIs from KDL policy and committed API locks",
     "homepage": "https://github.com/coilyco/umbra",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coilyco/umbra/releases/download/v0.278.0/umbra-windows-amd64.exe",
-            "hash": "77db3d589ee91d1694b931db8994446e6a2449f29b064b16e3bdda627f65251a",
+            "url": "https://github.com/coilyco/umbra/releases/download/v0.279.0/umbra-windows-amd64.exe",
+            "hash": "54ce949ab3833c344612ae0e354f1befa707d17c2ddf84452d62c6d8b0b61445",
             "bin": [["umbra-windows-amd64.exe", "umbra"]]
         },
         "arm64": {
-            "url": "https://github.com/coilyco/umbra/releases/download/v0.278.0/umbra-windows-arm64.exe",
-            "hash": "b3d4d25729f2e9f727dad208633427984ac3222e5d48677b5e0d463e869f4e25",
+            "url": "https://github.com/coilyco/umbra/releases/download/v0.279.0/umbra-windows-arm64.exe",
+            "hash": "22912924abe9dcfcb73b0456d5d336094c374d62b69d82f56fff46b20d8a4155",
             "bin": [["umbra-windows-arm64.exe", "umbra"]]
         }
     }
