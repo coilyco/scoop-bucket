@@ -27,6 +27,5 @@ Upstream-side contract:
 
 - [README.md](../README.md) - human-facing intro and install steps.
 - [AGENTS.md](../AGENTS.md) - agent-facing operating rules.
-- [.ward/ward.yaml](../.ward/ward.yaml) - catalog metadata only.
 
 Cross-reference convention from [coilysiren/agentic-os-kai#313](https://github.com/coilysiren/agentic-os-kai/issues/313).
