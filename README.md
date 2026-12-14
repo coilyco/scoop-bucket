@@ -1,16 +1,13 @@
 # scoop-bucket
 
-The Scoop bucket for every `coilyco-flight-deck` CLI on Windows. Sibling to the
-flight-deck [Homebrew tap](https://forgejo.coilysiren.me/coilyco-flight-deck/homebrew-tap),
-which serves the same tools on macOS and Linux.
-
-Forgejo is canonical here. Both the bucket and the binaries it points at are
-hosted on `forgejo.coilysiren.me`.
+The Scoop bucket for every `coilyco` CLI on Windows. Sibling to the
+[Homebrew tap](https://github.com/coilyco/homebrew-tap), which serves the same
+tools on macOS and Linux.
 
 ## Install
 
 ```powershell
-scoop bucket add coilyco-flight-deck https://forgejo.coilysiren.me/coilyco-flight-deck/scoop-bucket
+scoop bucket add coilyco-flight-deck https://github.com/coilyco/scoop-bucket
 ```
 
 Then install whichever tools you want:
@@ -27,15 +24,15 @@ Upgrade with `scoop update <name>`, or `scoop update *` for everything.
 
 - [`umbra`](bucket/umbra.json) - generates a standalone guarded CLI from
   KDL policy plus a committed lock. From
-  [umbra](https://forgejo.coilysiren.me/coilyco-flight-deck/umbra). Installed as
+  [umbra](https://github.com/coilyco/umbra). Installed as
   `specgen` before the driver took its framework's name.
 - [`agent-compose`](bucket/agent-compose.json) - composes the role, doctrine,
   and skill context an agent harness loads. From
-  [agent-compose](https://forgejo.coilysiren.me/coilyco-flight-deck/agent-compose).
+  [treehouse-servers](https://github.com/coilyco/treehouse-servers).
 - [`aos`](bucket/aos.json) - the agent runtime composition root. From
-  [agentic-os](https://forgejo.coilysiren.me/coilyco-flight-deck/agentic-os).
+  [agentic-os](https://github.com/coilyco/agentic-os).
 
-Every manifest pulls a prebuilt `*-windows-<arch>.exe` from a Forgejo release
+Every manifest pulls a prebuilt `*-windows-<arch>.exe` from a GitHub release
 and verifies it against the `SHA256SUMS` published with that release.
 
 ## How a version bump lands here
@@ -52,8 +49,7 @@ follows the `checkver` feeds in
 manifest **upstream itself published** at the newest complete release, checks it
 against that release's `SHA256SUMS`, and commits its bytes unchanged. The bucket
 receives upstream's manifest rather than re-deriving one, so the renderer stays
-in the repo that owns the shape. See [docs/autoupdate.md](docs/autoupdate.md) and
-[scoop-bucket#1](https://forgejo.coilysiren.me/coilyco-flight-deck/scoop-bucket/issues/1).
+in the repo that owns the shape. See [docs/autoupdate.md](docs/autoupdate.md).
 
 An upstream repo that wants a manifest here owes three things from its own
 `release.yml`: attach the built assets plus a `SHA256SUMS` covering them, attach
@@ -64,5 +60,3 @@ that train and no other.
 
 - [AGENTS.md](AGENTS.md) - agent-facing operating rules.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
-
-Cross-reference convention from [coilysiren/agentic-os#59](https://forgejo.coilysiren.me/coilyco-flight-deck/agentic-os/issues/59).
