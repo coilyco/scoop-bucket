@@ -4,22 +4,6 @@ The Scoop bucket for every `coilyco` CLI on Windows. Sibling to the
 [Homebrew tap](https://github.com/coilyco/homebrew-tap), which serves the same
 tools on macOS and Linux.
 
-## Install
-
-```powershell
-scoop bucket add coilyco-flight-deck https://github.com/coilyco/scoop-bucket
-```
-
-Then install whichever tools you want:
-
-```powershell
-scoop install coilyco-flight-deck/umbra
-scoop install coilyco-flight-deck/agent-compose
-scoop install coilyco-flight-deck/aos
-```
-
-Upgrade with `scoop update <name>`, or `scoop update *` for everything.
-
 ## What is in the bucket
 
 - [`umbra`](bucket/umbra.json) - generates a standalone guarded CLI from
