@@ -4,7 +4,7 @@ Baseline inventory of what `coilyco-flight-deck/scoop-bucket` ships today. Updat
 
 ## Manifests
 
-Bucket installed via `scoop bucket add coilyco-flight-deck https://github.com/coilyco/scoop-bucket`. Individual manifests installed with `scoop install coilyco-flight-deck/<name>`. Every manifest pulls a prebuilt `*-windows-<arch>.exe` from a GitHub release and verifies it against that release's `SHA256SUMS`.
+Every manifest pulls a prebuilt `*-windows-<arch>.exe` from a GitHub release and verifies it against that release's `SHA256SUMS`.
 
 - **[bucket/umbra.json](../bucket/umbra.json)** - tracks `coilyco-flight-deck/umbra` releases. Generates guarded CLIs from KDL policy and committed API locks. Published as `specgen` through v0.191.0.
 - **[bucket/agent-compose.json](../bucket/agent-compose.json)** - tracks `coilyco-flight-deck/agent-compose` releases. Core Roster context composition for native agent harnesses.
@@ -25,7 +25,7 @@ Upstream-side contract:
 
 ## See also
 
-- [README.md](../README.md) - human-facing intro and install steps.
+- [README.md](../README.md) - human-facing intro.
 - [AGENTS.md](../AGENTS.md) - agent-facing operating rules.
 
 Cross-reference convention from [coilysiren/agentic-os-kai#313](https://github.com/coilysiren/agentic-os-kai/issues/313).

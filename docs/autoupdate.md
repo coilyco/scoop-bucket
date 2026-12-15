@@ -36,5 +36,5 @@ Quiet failures get the same treatment: a deleted upstream 404s its feed and a
 
 ## See also
 
-- [README.md](../README.md) - human-facing intro and install steps.
+- [README.md](../README.md) - human-facing intro.
 - [FEATURES.md](FEATURES.md) - inventory of what ships today.
