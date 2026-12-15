@@ -14,13 +14,5 @@
         },
         "manifest": "https://github.com/coilyco/agentic-os/releases/download/aos-v$version/aos.json",
         "sums": "https://github.com/coilyco/agentic-os/releases/download/aos-v$version/SHA256SUMS"
-    },
-    "umbra.json": {
-        "checkver": {
-            "url": "https://github.com/coilyco/umbra/releases.atom",
-            "regex": "releases/tag/v([\\d.]+)"
-        },
-        "manifest": "https://github.com/coilyco/umbra/releases/download/v$version/umbra.json",
-        "sums": "https://github.com/coilyco/umbra/releases/download/v$version/SHA256SUMS"
     }
 }
