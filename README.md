@@ -35,7 +35,10 @@ against that release's `SHA256SUMS`, and commits its bytes unchanged. The bucket
 receives upstream's manifest rather than re-deriving one, so the renderer stays
 in the repo that owns the shape. See [docs/autoupdate.md](docs/autoupdate.md).
 
-An upstream repo that wants a manifest here owes three things from its own
+`umbra.json` is the exception: GoReleaser in umbra writes it here and publishes
+no manifest asset, so the hourly job does not follow it.
+
+An upstream repo that wants the hourly backstop owes three things from its own
 `release.yml`: attach the built assets plus a `SHA256SUMS` covering them, attach
 the rendered `<tool>.json` manifest, and tag consistently so one regex selects
 that train and no other.
