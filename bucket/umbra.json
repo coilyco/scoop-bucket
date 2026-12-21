@@ -1,19 +1,19 @@
 {
-    "version": "0.315.0",
+    "version": "0.316.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coilyco/umbra/releases/download/v0.315.0/umbra-windows-amd64.zip",
+            "url": "https://github.com/coilyco/umbra/releases/download/v0.316.0/umbra-windows-amd64.zip",
             "bin": [
                 "umbra.exe"
             ],
-            "hash": "cfac19cacd2182f84f2f9ec1f93b3fbf1bb3e15a1a7841d1ac4504c13fb26a36"
+            "hash": "bcc90ca4694a33eaf7afb1b821bd3d0dac88668782d4cc2b7706654f6631e39d"
         },
         "arm64": {
-            "url": "https://github.com/coilyco/umbra/releases/download/v0.315.0/umbra-windows-arm64.zip",
+            "url": "https://github.com/coilyco/umbra/releases/download/v0.316.0/umbra-windows-arm64.zip",
             "bin": [
                 "umbra.exe"
             ],
-            "hash": "a21a899e8f6ccfa075deff1f2ff7a5f97aca475b4588298158d550ccb383e18a"
+            "hash": "bd6edfe8851a1f383431324da11f160626d204cd2a7ac68151bb4b18e3e5ae62"
         }
     },
     "homepage": "https://github.com/coilyco/umbra",
