@@ -10,9 +10,6 @@ tools on macOS and Linux.
   KDL policy plus a committed lock. From
   [umbra](https://github.com/coilyco/umbra). Installed as
   `specgen` before the driver took its framework's name.
-- [`agent-compose`](bucket/agent-compose.json) - composes the role, doctrine,
-  and skill context an agent harness loads. From
-  [treehouse-servers](https://github.com/coilyco/treehouse-servers).
 - [`aos`](bucket/aos.json) - the agent runtime composition root. From
   [agentic-os](https://github.com/coilyco/agentic-os).
 
