@@ -1,12 +1,4 @@
 {
-    "agent-compose.json": {
-        "checkver": {
-            "url": "https://github.com/coilyco/agent-compose/releases.atom",
-            "regex": "releases/tag/v([\\d.]+)"
-        },
-        "manifest": "https://github.com/coilyco/agent-compose/releases/download/v$version/agent-compose.json",
-        "sums": "https://github.com/coilyco/agent-compose/releases/download/v$version/SHA256SUMS"
-    },
     "aos.json": {
         "checkver": {
             "url": "https://github.com/coilyco/agentic-os/releases.atom",
