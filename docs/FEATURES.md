@@ -1,15 +1,15 @@
 # Features
 
-Baseline inventory of what `coilyco-flight-deck/scoop-bucket` ships today. Update when a manifest is added, removed, or materially reshaped.
+Baseline inventory of what `coilyco/scoop-bucket` ships today. Update when a manifest is added, removed, or materially reshaped.
 
 ## Manifests
 
 Every manifest pulls a prebuilt `*-windows-<arch>.exe` from a GitHub release and verifies it against that release's `SHA256SUMS`.
 
-- **[bucket/umbra.json](../bucket/umbra.json)** - tracks `coilyco-flight-deck/umbra` releases. Generates guarded CLIs from KDL policy and committed API locks. Published as `specgen` through v0.191.0.
-- **[bucket/aos.json](../bucket/aos.json)** - tracks `aos-v*` releases from `coilyco-flight-deck/agentic-os`. The agent runtime composition root.
+- **[bucket/umbra.json](../bucket/umbra.json)** - tracks `coilyco/umbra` releases. Generates guarded CLIs from KDL policy and committed API locks. Published as `specgen` through v0.191.0.
+- **[bucket/aos.json](../bucket/aos.json)** - tracks `aos-v*` releases from `coilyco/agentic-os`. The agent runtime composition root.
 
-The `o2r` manifest is gone, because its upstream `otel-a2a-relay-cli` is archived. The `ward` manifest is gone for the same reason: `coilyco-flight-deck/ward` is archived so every URL it carried returned 404.
+The `o2r` manifest is gone, because its upstream `otel-a2a-relay-cli` is archived. The `ward` manifest is gone for the same reason: `coilyco/ward` is archived so every URL it carried returned 404.
 
 ## Autoupdate
 
