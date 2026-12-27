@@ -1,6 +1,6 @@
 ---
 name: repo-scoop-bucket
-description: Scoop bucket for Windows binaries published by coilyco-flight-deck. Triggers - scoop-bucket, automation, devops, scoop
+description: Scoop bucket for Windows binaries published by coilyco. Triggers - scoop-bucket, automation, devops, scoop
 ---
 
 # repo-scoop-bucket

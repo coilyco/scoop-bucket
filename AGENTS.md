@@ -2,13 +2,13 @@
 ward:
   workflow: pull-request-and-merge
 ---
-# Agent instructions for `coilyco-flight-deck/scoop-bucket`
+# Agent instructions for `coilyco/scoop-bucket`
 
 Orientation for fresh Claude / mobile sessions. Keep this short.
 
 ## Scope
 
-The Scoop bucket for `coilyco-flight-deck/*` tools on Windows. Sibling to the flight-deck Homebrew tap. Each `bucket/*.json` manifest points at a release asset published from its upstream repo.
+The Scoop bucket for `coilyco/*` tools on Windows. Sibling to the flight-deck Homebrew tap. Each `bucket/*.json` manifest points at a release asset published from its upstream repo.
 
 ## Project shape
 
@@ -18,7 +18,7 @@ The Scoop bucket for `coilyco-flight-deck/*` tools on Windows. Sibling to the fl
 
 ## Repo boundaries
 
-This repo only hosts manifests. Source code for each tool lives in its own `coilyco-flight-deck/*` repo. Releases are produced upstream and consumed here.
+This repo only hosts manifests. Source code for each tool lives in its own `coilyco/*` repo. Releases are produced upstream and consumed here.
 
 ## Commands
 
