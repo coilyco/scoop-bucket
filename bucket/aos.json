@@ -1,12 +1,12 @@
 {
-    "version": "0.1129.0",
+    "version": "0.1130.0",
     "description": "Agent runtime composition root for Agentic OS",
     "homepage": "https://github.com/coilyco/agentic-os",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coilyco/agentic-os/releases/download/aos-v0.1129.0/aos-windows-amd64.exe",
-            "hash": "279dbcc22252745fc793d101dd2fac7a9d44cfbb784f37a4865ded289c6a9e4d",
+            "url": "https://github.com/coilyco/agentic-os/releases/download/aos-v0.1130.0/aos-windows-amd64.exe",
+            "hash": "99fa4658c94183585f767938993db523ae1cf9dcc9692028c69f488eafddbab8",
             "bin": [
                 ["aos-windows-amd64.exe", "aos"],
                 ["aoscompose-windows-amd64.exe", "aoscompose"],
@@ -16,7 +16,7 @@
         }
     },
     "pre_install": [
-        "Invoke-WebRequest -Uri 'https://github.com/coilyco/agentic-os/releases/download/aos-v0.1129.0/aoscompose-windows-amd64.exe' -OutFile \"$dir/aoscompose-windows-amd64.exe\"; if ((Get-FileHash \"$dir/aoscompose-windows-amd64.exe\" -Algorithm SHA256).Hash -ne '279dbcc22252745fc793d101dd2fac7a9d44cfbb784f37a4865ded289c6a9e4d') { throw 'aoscompose checksum mismatch' }",
-        "Invoke-WebRequest -Uri 'https://github.com/coilyco/agentic-os/releases/download/aos-v0.1129.0/aosguard-windows-amd64.exe' -OutFile \"$dir/aosguard-windows-amd64.exe\"; if ((Get-FileHash \"$dir/aosguard-windows-amd64.exe\" -Algorithm SHA256).Hash -ne '9226a721cb55b398f2f17d1ce1630a12721a9a25368c311d139681ded608f97f') { throw 'aosguard checksum mismatch' }"
+        "Invoke-WebRequest -Uri 'https://github.com/coilyco/agentic-os/releases/download/aos-v0.1130.0/aoscompose-windows-amd64.exe' -OutFile \"$dir/aoscompose-windows-amd64.exe\"; if ((Get-FileHash \"$dir/aoscompose-windows-amd64.exe\" -Algorithm SHA256).Hash -ne '99fa4658c94183585f767938993db523ae1cf9dcc9692028c69f488eafddbab8') { throw 'aoscompose checksum mismatch' }",
+        "Invoke-WebRequest -Uri 'https://github.com/coilyco/agentic-os/releases/download/aos-v0.1130.0/aosguard-windows-amd64.exe' -OutFile \"$dir/aosguard-windows-amd64.exe\"; if ((Get-FileHash \"$dir/aosguard-windows-amd64.exe\" -Algorithm SHA256).Hash -ne '652dbda59b5abde6da0562289bc623dab5e903deb18a058a79f5a1749df70d25') { throw 'aosguard checksum mismatch' }"
     ]
 }
